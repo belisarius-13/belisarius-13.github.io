@@ -1,5 +1,30 @@
 {
   "articles": [
+    {
+      "title": "Following a suspicious Entra session to the device it registered",
+      "attribution": "Andrea Hatcher, Matt Poto and Andrew Schwartz · Huntress · 3 December 2026",
+      "url": "https://www.huntress.com/blog/device-code-phishing-m365-registrations",
+      "summary": "Huntress traced a device-code phishing session across an IP change by following its session ID. The Entra audit log then identified the newly registered device. The write-up shows how to connect a suspicious sign-in to a specific device an analyst can investigate.",
+      "tags": [
+        "Entra ID",
+        "Defender XDR",
+        "Identity Threat Hunting"
+      ],
+      "source_label": "Original Huntress investigation"
+    },
+    {
+      "title": "When a Sentinel RDP alert loses its source IP",
+      "attribution": "Muhammad-Rafiullah · Microsoft Sentinel community repository · Merged 3 December 2026",
+      "url": "https://github.com/Azure/Azure-Sentinel/pull/15855",
+      "summary": "A nested Remote Desktop detection still found the expected logons after a rule change, but its alerts lost the source IP and account name. The contributor used sample Windows events to show why a detection test should check the evidence an analyst receives as well as the number of matches.",
+      "tags": [
+        "Microsoft Sentinel",
+        "Windows Security",
+        "KQL",
+        "Detection Engineering"
+      ],
+      "source_label": "Original change and test results"
+    },
     [
       "Cybersecurity skills",
       "Rohit Tamma · Substack",

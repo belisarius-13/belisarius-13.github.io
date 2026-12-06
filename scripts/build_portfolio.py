@@ -103,10 +103,18 @@ reading = json.loads((ROOT / 'project/reading.json').read_text())
 
 def reading_links(entries):
  items = []
- for title, attribution, url in entries:
+ for entry in entries:
+  if isinstance(entry, dict):
+   title, attribution, url = entry['title'], entry['attribution'], entry['url']
+   detail = (f'<span>{escape(entry["summary"])}</span>'
+             f'<span>Topics: {escape(" · ".join(entry["tags"]))}</span>'
+             f'<span>{escape(entry["source_label"])} ↗</span>')
+  else:
+   title, attribution, url = entry
+   detail = ''
   if urlsplit(url).scheme != 'https':
    raise ValueError(f'Reading link must use HTTPS: {url}')
-  items.append(f'<a href="{escape(url, quote=True)}"><strong>{escape(title)} ↗</strong><span>{escape(attribution)}</span></a>')
+  items.append(f'<a href="{escape(url, quote=True)}"><strong>{escape(title)} ↗</strong><span>{escape(attribution)}</span>{detail}</a>')
  return '<div class="reading-links">' + ''.join(items) + '</div>'
 
 shelves = []
@@ -116,7 +124,7 @@ for category, books in reading['books'].items():
 reading_main = (
  '<main id="reading"><section><small>Joseph Daniels</small><h1>Reading.</h1>'
  '<p class="intro">Articles, incident reports and books that catch my interest.</p></section>'
- '<section><h2>Articles and case studies</h2>' + reading_links(reading['articles']) + '</section>'
+ '<section id="curated-topics"><h2>Curated Topics</h2><p>Research and write-ups by other authors, selected for further reading. My own investigations are in <a href="index.html#notes">Field Notes</a>.</p>' + reading_links(reading['articles']) + '</section>'
  '<section><h2>My bookshelf</h2>' + ''.join(shelves) + '</section></main>'
 )
 (OUT / 'reading.html').write_text(reading_head + reading_main + reading_footer)
