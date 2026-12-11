@@ -1,6 +1,31 @@
 {
   "articles": [
     {
+      "title": "Three Entra role assignments hidden by a KQL time boundary",
+      "attribution": "descambiado · Microsoft Sentinel community repository · Merged 10 December 2026",
+      "url": "https://github.com/Azure/Azure-Sentinel/pull/15910",
+      "summary": "Three directory role assignments occurred within 38 seconds, yet a hunt split them across two clock intervals and missed the burst. The contributor also shows where Entra audit records carry the role name and documents which fixes were exercised in a lab tenant.",
+      "tags": [
+        "Entra ID",
+        "Microsoft Sentinel",
+        "KQL",
+        "Identity Threat Hunting"
+      ],
+      "source_label": "Original change and lab results"
+    },
+    {
+      "title": "Testing a Sentinel activity baseline with two users and a spike",
+      "attribution": "Muhammad-Rafiullah · Microsoft Sentinel community repository · Merged 7 December 2026",
+      "url": "https://github.com/Azure/Azure-Sentinel/pull/15764",
+      "summary": "A Box activity rule returned no alerts across 19 synthetic test cases. The rewrite compares each user’s latest hour with their own earlier active hours. Its test cases distinguish a sudden burst from a consistently busy account and check the exact alert threshold.",
+      "tags": [
+        "Microsoft Sentinel",
+        "Detection Engineering",
+        "KQL"
+      ],
+      "source_label": "Original rule and test cases"
+    },
+    {
       "title": "Following a suspicious Entra session to the device it registered",
       "attribution": "Andrea Hatcher, Matt Poto and Andrew Schwartz · Huntress · 3 December 2026",
       "url": "https://www.huntress.com/blog/device-code-phishing-m365-registrations",
