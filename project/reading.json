@@ -25,6 +25,30 @@
       ],
       "source_label": "Original change and test results"
     },
+    {
+      "title": "Tracing an Entra sign-in to a new authenticator in 18 seconds",
+      "attribution": "Andrea Hatcher and Grant Wilsey · Huntress · 14 December 2026",
+      "url": "https://www.huntress.com/blog/hostile-harbor-phishing-kit",
+      "summary": "Huntress followed a Microsoft 365 sign-in through My Sign-Ins and Account Controls to the registration of a code-only authenticator. The timeline gives identity responders a precise question to investigate after a suspicious sign-in: which authentication method was added, and when?",
+      "tags": [
+        "Entra ID",
+        "Identity Threat Hunting",
+        "Incident Response"
+      ],
+      "source_label": "Original Huntress investigation"
+    },
+    {
+      "title": "Reconstructing remote share encryption when endpoint coverage starts late",
+      "attribution": "Harlan Carvey and Lindsey O'Donnell-Welch · Huntress · 14 December 2026",
+      "url": "https://www.huntress.com/blog/aurora-ransomware",
+      "summary": "In a legal-sector incident, Huntress traced activity from VPN access to a Windows host used to encrypt network shares. The investigation shows which events survived a three-day gap in endpoint coverage and why the available evidence could not establish whether data left the network.",
+      "tags": [
+        "Windows Security",
+        "Endpoint Visibility",
+        "Incident Response"
+      ],
+      "source_label": "Original Huntress investigation"
+    },
     [
       "Cybersecurity skills",
       "Rohit Tamma · Substack",
