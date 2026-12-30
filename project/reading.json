@@ -49,6 +49,32 @@
       ],
       "source_label": "Original Huntress investigation"
     },
+    {
+      "title": "Following an Ivanti integration from Entra sign-in to mailbox search",
+      "attribution": "Microsoft Security Research and Microsoft Defender Experts · 22 December 2026",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
+      "summary": "Microsoft traced Storm-3429 from application sign-ins to Microsoft Graph mailbox searches. Its hunting queries distinguish a search from a request for an individual message and show how to identify the service principal behind each action.",
+      "tags": [
+        "Entra ID",
+        "Microsoft Sentinel",
+        "Workload Identities",
+        "Threat Hunting"
+      ],
+      "source_label": "Original Microsoft investigation"
+    },
+    {
+      "title": "Counting Temporary Access Pass registrations once per pass",
+      "attribution": "descambiado · Microsoft Sentinel community repository · Merged 22 December 2026",
+      "url": "https://github.com/Azure/Azure-Sentinel/pull/16043",
+      "summary": "One administrator-created pass produced four rows in a Sentinel hunt while an application-created pass disappeared entirely. Using audit logs from a lab tenant, the contributor corrected both errors and checked the results against failed registrations and deletions.",
+      "tags": [
+        "Entra ID",
+        "Microsoft Sentinel",
+        "KQL",
+        "Detection Engineering"
+      ],
+      "source_label": "Original query fix and lab results"
+    },
     [
       "Cybersecurity skills",
       "Rohit Tamma · Substack",
