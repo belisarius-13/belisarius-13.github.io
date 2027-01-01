@@ -1,6 +1,31 @@
 {
   "articles": [
     {
+      "title": "Finding one process that writes the same filename across a Windows host",
+      "attribution": "Asad Maqsood · Microsoft Sentinel community repository · Merged 28 December 2026",
+      "url": "https://github.com/Azure/Azure-Sentinel/pull/16062",
+      "summary": "Maqsood tested a Sysmon file-creation hunt with empty files. One process crossed the threshold at 20 paths while a 19-path control stayed out. An installer also matched in replay, showing why the writer matters when investigating possible ransom notes.",
+      "tags": [
+        "Windows Security",
+        "Sysmon",
+        "Microsoft Sentinel",
+        "Threat Hunting"
+      ],
+      "source_label": "Original query and validation results"
+    },
+    {
+      "title": "Following a guest identity across Entra sign-in and audit logs",
+      "attribution": "descambiado · Microsoft Sentinel community repository · Merged 28 December 2026",
+      "url": "https://github.com/Azure/Azure-Sentinel/pull/16064",
+      "summary": "An external account can appear under different names in sign-in and audit records. The contributor joins the two by object ID and verifies the operation names recorded for policy creation and deletion. The lab tested the join with an external member account.",
+      "tags": [
+        "Entra ID",
+        "Microsoft Sentinel",
+        "KQL"
+      ],
+      "source_label": "Original fix and lab results"
+    },
+    {
       "title": "Following a suspicious Entra session to the device it registered",
       "attribution": "Andrea Hatcher, Matt Poto and Andrew Schwartz · Huntress · 3 December 2026",
       "url": "https://www.huntress.com/blog/device-code-phishing-m365-registrations",
